@@ -1,0 +1,41 @@
+# File Reader Skill Dependencies
+
+## Core Dependencies
+python-docx>=0.8.11          # DOCX file reading
+PyPDF2>=3.0.0               # PDF text extraction
+pdfplumber>=0.10.0          # PDF table extraction and advanced features
+pandas>=2.0.0               # Excel/CSV reading
+openpyxl>=3.1.0             # Excel file support
+pillow>=10.0.0              # Image processing
+pytesseract>=0.3.10         # OCR for images and PDFs
+chardet>=5.2.0              # Encoding detection
+charset-normalizer>=3.3.0   # Modern encoding detection
+beautifulsoup4>=4.12.0      # HTML parsing
+lxml>=4.9.0                 # XML/HTML parsing
+pyyaml>=6.0                 # YAML parsing
+
+## Optional Dependencies
+# For advanced PDF features
+pdf2image>=1.16.0           # PDF to image conversion
+# For archive files
+py7zr>=0.20.0               # 7z archive support
+# For better text extraction
+cchardet>=2.1.7             # Faster encoding detection
+# For document metadata
+olefile>=0.46               # OLE file support (old Office formats)
+
+## System Dependencies
+# Tesseract OCR (required for image/text extraction)
+# Windows: https://github.com/UB-Mannheim/tesseract/wiki
+# macOS: brew install tesseract
+# Linux: sudo apt-get install tesseract-ocr
+
+## Installation
+# Basic installation:
+# pip install -r requirements.txt
+
+# Minimal installation (text files only):
+# pip install chardet charset-normalizer
+
+# Full installation with all features:
+# pip install python-docx PyPDF2 pdfplumber pandas openpyxl pillow pytesseract chardet charset-normalizer beautifulsoup4 lxml pyyaml

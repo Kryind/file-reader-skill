@@ -1,0 +1,49 @@
+# Sample Text File
+
+This is a sample text file for testing the file-reader skill.
+
+## Features to Test
+
+1. Encoding detection
+2. Line reading
+3. Format preservation
+4. Output formatting
+
+## Test Content
+
+Lorem ipsum dolor sit amet, consectetur adipiscing elit. 
+Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
+
+测试中文内容 - Test Chinese content
+Prueba de contenido en español - Test Spanish content
+テスト日本語コンテンツ - Test Japanese content
+
+## Special Characters
+
+• Bullet points
+✓ Check marks
+→ Arrows
+© Copyright symbols
+™ Trademark symbols
+
+## Code Example
+
+```python
+def hello_world():
+    print("Hello, World!")
+    return True
+```
+
+## Table Example
+
+| Column 1 | Column 2 | Column 3 |
+|----------|----------|----------|
+| Data A1  | Data A2  | Data A3  |
+| Data B1  | Data B2  | Data B3  |
+| Data C1  | Data C2  | Data C3  |
+
+## End of File
+
+This is the end of the sample text file.
+Created: 2026-04-01
+Purpose: Testing file-reader skill functionality.
